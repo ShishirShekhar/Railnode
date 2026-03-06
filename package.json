@@ -83,7 +83,7 @@
     "@types/node": "^25.2.3",
     "@types/pg": "^8.16.0",
     "eslint": "^9.20.0",
-    "globals": "^15.14.0",
+    "globals": "^17.4.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.24.0"
   }
